@@ -18,3 +18,5 @@ However, this is just a wrapper to CloudFormation. This means we are always lock
 
 Terraform uses HCL language. It is a new language and many developers will have to learn it. Learning a new language and working on different languages at the same time is not ideal. But Terraform allows us to create different resources in different cloud providers with the same code. 
 
+## Update
+I discovered that terraform stores secrets as plain text in state files. This is a security issue, because of this I created RDS using cloud formation
